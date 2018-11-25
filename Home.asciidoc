@@ -1,0 +1,101 @@
+:source-highlighter: highlightjs
+
+== Java Upgrade Course
+
+Safari Books Online, https://www.safaribooksonline.com/
+
+Ken Kousen +
+ken.kousen@kousenit.com +
+https://twitter.com/kenkousen[@kenkousen]
+
+This document is for notes that come up during class. It's also an easy way to share code and other materials.
+
+- HTML materials: http://www.kousenit.com/java8
+- GitHub repository: https://github.com/kousen/java_upgrade
+- Java 8 repository: https://github.com/kousen/java_8_recipes
+- Java 9+ repository: https://github.com/kousen/java_9_recipes
+
+- Java 11 documentation: https://docs.oracle.com/en/java/javase/11/
+- JShell User's Guide: https://www.oracle.com/pls/topic/lookup?ctx=javase11&id=JSHEL-GUID-630F27C8-1195-4989-9F6B-2C51D46F52C8
+- JavaDocs: https://docs.oracle.com/en/java/javase/11/docs/api/overview-summary.html
+
+You need Java 8 or above for this course. The repositories all have been tested under Java 11 (OpenJDK 11.0.1).
+
+Java Is Still Free link (post on Medium):
+
+https://medium.com/@javachampions/java-is-still-free-c02aef8c9e04
+
+=== Import GitHub repository into IDE
+
+IntelliJ:: Import the `build.gradle` file
+. Use `Open` if an existing project is open, or `Import` otherwise
+. Navigate to the `build.gradle` file in the root of the project
+. Accept all the defaults in the _Import_ wizard
+
+Eclipse:: Create an Eclipse project and import it
+. From a command prompt, execute `>gradlew cleanEclipse eclipse`
+. Use File -> Open -> General -> Existing Projects Into Workspace -> navigate to the root of the project and select it
+
+=== Setting a Gradle proxy (if necessary)
+
+If you have a proxy to configure, create a file called `gradle.properties` in either the project root directory or in `~/.gradle` (create that folder if necessary) and add:
+
+[source,groovy]
+----
+systemProp.http.proxyHost=www.somehost.org
+systemProp.http.proxyPort=8080
+systemProp.http.proxyUser=userid
+systemProp.http.proxyPassword=password
+systemProp.http.nonProxyHosts=*.nonproxyrepos.com|localhost
+
+systemProp.https.proxyHost=www.somehost.org
+systemProp.https.proxyPort=8080
+systemProp.https.proxyUser=userid
+systemProp.https.proxyPassword=password
+systemProp.https.nonProxyHosts=*.nonproxyrepos.com|localhost
+----
+
+Java Updates since 1.8:
+
+https://docs.oracle.com/en/java/javase/11/language/index.html#JSLAN-GUID-8693D1DF-3DE3-4588-ABA8-397C65B4169A
+
+Java 9 added Java Platform Module System (JPMS) +
+  
+See Jigsaw docs at OpenJDK: http://openjdk.java.net/projects/jigsaw/
+
+Java 10 added Local Variable Type Inference (LVTI)
+
+See style guide at http://openjdk.java.net/projects/amber/LVTIstyle.html
+
+== References
+
+NOTE: Links are given for Safari Books Online when available.
+
+=== Books
+
+- _Modern Java Recipes_, me, O'Reilly Media,
+https://www.safaribooksonline.com/library/view/modern-java-recipes/9781491973165/
+
+- _Modern Java in Action_, Urma, Fusco, and Mycroft, Manning,
+https://www.manning.com/books/modern-java-in-action
+
+- _Java SE 8 for the Really Impatient_, Horstmann, Addison-Wesley,
+https://www.safaribooksonline.com/library/view/java-se-8/9780133430202/
+
+- _Functional Programming in Java_, Subramaniam, Pragmatic Bookshelf,
+https://www.safaribooksonline.com/library/view/functional-programming-in/9781941222690/
+
+=== Video courses
+
+- _Advanced Java Development_,
+https://www.safaribooksonline.com/library/view/advanced-java-development/9781491960400/
+
+- _Understanding Java 8 Generics_,
+https://www.safaribooksonline.com/library/view/understanding-java-8/9781491978153/
+
+- _Spring Framework Essentials_,
+https://www.safaribooksonline.com/library/view/spring-framework-essentials/9781491942680/
+
+- _Reactive Spring_,
+https://www.safaribooksonline.com/library/view/reactive-spring/9781492025733/
+

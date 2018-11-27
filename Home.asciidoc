@@ -67,6 +67,16 @@ Java 10 added Local Variable Type Inference (LVTI)
 
 See style guide at http://openjdk.java.net/projects/amber/LVTIstyle.html
 
+== Parallel streams
+
+For parallelization to be beneficial:
+
+* Either a lot of data, or a process that takes a lot of time per element
+* Data that is easy to partition
+* The operations must be stateless and associative
+
+Java streams by default use a `ForkJoinPool` whose size matches the number of processors.
+
 == References
 
 NOTE: Links are given for Safari Books Online when available.

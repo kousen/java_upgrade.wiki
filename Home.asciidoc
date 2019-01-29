@@ -67,6 +67,24 @@ Java 10 added Local Variable Type Inference (LVTI)
 
 See style guide at http://openjdk.java.net/projects/amber/LVTIstyle.html
 
+== Additional topics (if time available)
+
+(Some are on the outline, but some aren't)
+
+* Optional
+* File I/O
+* Lazy streams
+* Deferred execution
+* The `peek` method
+* Boxed streams
+* `map` vs `flatMap`
+* Closure composition
+* The `reduce` method
+* Exception handling
+* Partitioning and grouping
+* Downstream collectors
+* The `java.time` package
+
 == Parallel streams
 
 For parallelization to be beneficial:

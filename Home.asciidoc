@@ -108,7 +108,7 @@ https://www.safaribooksonline.com/library/view/modern-java-recipes/9781491973165
 https://www.manning.com/books/modern-java-in-action
 
 - _Java SE 8 for the Really Impatient_, Horstmann, Addison-Wesley,
-https://www.safaribooksonline.com/library/view/java-se-8/9780133430202/
+https://learning.oreilly.com/library/view/java-se-8/9780133430202/
 
 - _Functional Programming in Java_, Subramaniam, Pragmatic Bookshelf,
 https://www.safaribooksonline.com/library/view/functional-programming-in/9781941222690/
